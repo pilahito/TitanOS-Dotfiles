@@ -46,9 +46,11 @@ y mantener el sistema, con módulos separados:
 | Perfiles | Cambiar de escritorio con copia de seguridad | Existe: `cambiar-perfil.sh` |
 | Tienda | Catálogo de temas, dotfiles y fondos para instalar con un clic, con enlace al autor original | Idea |
 | Radar de dotfiles | Avisar de dotfiles nuevos compatibles con tu Hyprland | Existe en la app TitanOS (aún no publicada) |
-| Periféricos | Teclado, ratón, auriculares, cámara y RGB de la torre | Es un proyecto aparte: [Khaos](https://github.com/pilahito/Khaos) |
 | Copias y recuperación | Instantánea antes de instalar algo y vuelta atrás | Idea |
 | Comunidad | Aportar perfiles y modelos con issues y pull requests | Idea |
+
+Los periféricos (teclado, ratón, auriculares, cámara y RGB) **no forman parte de TitanOS**: los gestiona
+[Khaos](https://github.com/pilahito/Khaos), un proyecto independiente.
 
 Cada elemento de la tienda debería indicar su autor, su enlace y su licencia, y no redistribuir
 nada sin permiso. Las ideas y contribuciones son bienvenidas en los issues.
