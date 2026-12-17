@@ -37,20 +37,23 @@ Este proyecto no es el autor de los escritorios que gestiona. Cada uno pertenece
 
 Para usar un perfil de terceros, descárgalo de su repositorio y colócalo en `perfiles/NOMBRE/config/`.
 
-## Idea: un gestor de «un poco de todo» (hoja de ruta)
-Esto es una **idea, no está implementado todo**. La meta es un único gestor para personalizar
-y mantener el sistema, con módulos separados:
+## Qué es TitanOS y hacia dónde va
+TitanOS es el gestor del **rendimiento y de los temas del sistema**, y debe funcionar con
+**cualquier plataforma de dotfiles** (end4, Caelestia, Noctalia, 43PR, ML4W, HyDE, etc.).
+Esto es una **hoja de ruta: no todo está implementado**.
 
-| Módulo | Qué haría | Estado |
+| Área | Qué hace o haría | Estado |
 | --- | --- | --- |
-| Perfiles | Cambiar de escritorio con copia de seguridad | Existe: `cambiar-perfil.sh` |
-| Tienda | Catálogo de temas, dotfiles y fondos para instalar con un clic, con enlace al autor original | Idea |
-| Radar de dotfiles | Avisar de dotfiles nuevos compatibles con tu Hyprland | Existe en la app TitanOS (aún no publicada) |
-| Copias y recuperación | Instantánea antes de instalar algo y vuelta atrás | Idea |
-| Comunidad | Aportar perfiles y modelos con issues y pull requests | Idea |
+| Perfiles de dotfiles | Cambiar de plataforma con copia de seguridad y vuelta atrás | Existe: `cambiar-perfil.sh` |
+| Temas del sistema | Aplicar temas completos (barra, menús, colores) de cada plataforma | Parcial: temas de Noctalia y end4-pC |
+| Rendimiento | Ver CPU, temperatura, GPU, memoria, discos y servicios | Existe: solo lectura, en la app TitanOS (aún no publicada) |
+| Rendimiento | Ajustar el sistema (energía, procesos, arranque) | Idea |
+| Tienda | Catálogo de temas, dotfiles y fondos con enlace al autor original | Idea |
+| Radar de dotfiles | Avisar de dotfiles nuevos compatibles con tu Hyprland | Existe en la app (aún no publicada) |
+| Comunidad | Aportar perfiles y temas con issues y pull requests | Idea |
 
-Los periféricos (ratón, auriculares, teclado, placa base, RGB y similares) **no forman parte de TitanOS**: los gestiona
-[Khaos](https://github.com/pilahito/Khaos), un proyecto independiente.
+Los periféricos (ratón, auriculares, teclado, placa base, RGB y similares) **no forman parte de
+TitanOS**: los gestiona [Khaos](https://github.com/pilahito/Khaos), un proyecto independiente.
 
 Cada elemento de la tienda debería indicar su autor, su enlace y su licencia, y no redistribuir
 nada sin permiso. Las ideas y contribuciones son bienvenidas en los issues.
