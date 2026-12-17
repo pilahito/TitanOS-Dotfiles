@@ -1,0 +1,6 @@
+# Lo gestiona titan-tema
+
+[widget.workspaces]
+style = "regular"
+show_icons = true
+colorize_icons = false

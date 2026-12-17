@@ -1,0 +1,2 @@
+[widget.volume.actions]
+right = "exec /usr/bin/pavucontrol"

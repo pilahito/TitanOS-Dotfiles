@@ -1,0 +1,26 @@
+# Aspecto Graphite Mono; dock, español y botones se gestionan aparte.
+[bar.default]
+thickness = 36
+border = "#666C76"
+background_opacity = 0.96
+start = ["launcher", "workspaces"]
+center = ["clock"]
+end = ["group:g1", "tray", "notifications", "network", "volume", "session"]
+
+[dock]
+border = "primary"
+background_opacity = 0.96
+
+[shell.launcher]
+layout = "full"
+width = 1100
+show_navigation_labels = true
+app_grid = true
+search_position = "top"
+default_view = "all"
+show_icons = true
+categories = true
+
+[shell.panel]
+launcher_placement = "floating"
+launcher_position = "center"

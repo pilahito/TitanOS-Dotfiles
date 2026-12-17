@@ -1,0 +1,20 @@
+[dock]
+enabled = true
+position = "bottom"
+active_monitor_only = false
+show_running = true
+show_dots = true
+auto_hide = false
+reserve_space = true
+icon_size = 41
+main_axis_padding = 16
+cross_axis_padding = 6
+item_spacing = 7
+margin_edge = 12
+radius = 21
+border = "primary"
+border_width = 1.0
+background_opacity = 0.94
+magnification = true
+magnification_scale = 1.25
+launcher_position = "start"

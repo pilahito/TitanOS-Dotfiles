@@ -1,0 +1,47 @@
+# Bocchi: floating panel and app grid. Remove this override to return to the original layout.
+[bar.default]
+position = "top"
+concave_edge_corners = false
+margin_edge = 12
+margin_ends = "5%"
+radius_top_left = 18
+radius_top_right = 18
+radius_bottom_left = 18
+radius_bottom_right = 18
+thickness = 41
+background_opacity = 0.95
+border = "#EAB2C2"
+border_width = 1.0
+padding = 15
+widget_spacing = 9
+start = ["launcher", "workspaces", "active_window"]
+center = ["clock", "media"]
+end = ["group:g1", "tray", "notifications", "network", "volume", "session"]
+
+[widget.clock]
+format = "{:%-I:%M %p · %d/%m}"
+color = "primary"
+
+[widget.launcher]
+color = "primary"
+capsule = true
+capsule_fill = "primary_container"
+
+[widget.workspaces]
+active_pill_size = 1.9
+show_labels = true
+
+[shell.launcher]
+layout = "full"
+search_position = "top"
+default_view = "all"
+app_grid = true
+width = 940
+show_icons = true
+show_app_origin_indicator = false
+show_navigation_labels = true
+
+[shell.panel]
+launcher_placement = "floating"
+launcher_position = "center"
+open_near_click_launcher = false
