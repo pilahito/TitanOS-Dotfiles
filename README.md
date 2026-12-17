@@ -49,7 +49,7 @@ y mantener el sistema, con módulos separados:
 | Copias y recuperación | Instantánea antes de instalar algo y vuelta atrás | Idea |
 | Comunidad | Aportar perfiles y modelos con issues y pull requests | Idea |
 
-Los periféricos (teclado, ratón, auriculares, cámara y RGB) **no forman parte de TitanOS**: los gestiona
+Los periféricos (ratón, auriculares, teclado, placa base, RGB y similares) **no forman parte de TitanOS**: los gestiona
 [Khaos](https://github.com/pilahito/Khaos), un proyecto independiente.
 
 Cada elemento de la tienda debería indicar su autor, su enlace y su licencia, y no redistribuir
